@@ -1,0 +1,27 @@
+FOR FIRST TIME
+
+1) open cmd
+
+2) create python virtual environment 
+python -m venv pyvirenv
+
+3) activate env
+pyvirenv\Scripts\activate.bat
+
+4) install requirements
+pip install -r requirements.txt
+
+5) start the backend
+uvicorn main:app --reload
+
+6) open the web app
+http://127.0.0.1:8000/
+
+
+IF NOT FIRST TIME
+
+1) open cmd
+
+2) pyvirenv\Scripts\activate
+
+3) uvicorn main:app --reload
